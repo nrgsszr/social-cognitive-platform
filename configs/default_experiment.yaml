@@ -1,0 +1,14 @@
+# Default scientific experiment condition (Phase 2 shipped values).
+# Default topology is `complete`. The other families (ring_lattice,
+# erdos_renyi, small_world) exist but are not the default.
+schema_version: "1.0.0"
+experiment_id: default_smoke
+memory_type: fifo
+policy_type: mock_llm
+topology: complete
+population_size: 5
+run_seeds: [42]
+model_id: mock-llm-v1
+prompt_version: v1
+embedding_model_id: mock-emb-v1
+embedding_dimensions: 8

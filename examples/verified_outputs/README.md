@@ -1,0 +1,1 @@
+Verified reference-backend examples. These demonstrate engineering behavior, not empirical semantic intelligence. Every cognitive smoke run includes its exact YAML-expanded configuration, context/state traces, goal evidence and evaluation. The 30-run comparison aggregates and four synthetic decision probes are included for inspection. See docs/VALIDATION_COGNITIVE_V3.md.

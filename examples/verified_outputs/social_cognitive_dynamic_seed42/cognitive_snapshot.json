@@ -1,0 +1,4581 @@
+{
+  "agent_0": {
+    "agent_id": "agent_0",
+    "topic": "The university is considering extending library opening hours.",
+    "profile": {
+      "role": "student",
+      "description": "Often studies after evening classes"
+    },
+    "interests": [
+      "library",
+      "hours",
+      "study"
+    ],
+    "forbidden_actions": [],
+    "stance": 0.7209155848982682,
+    "uncertainty": 0.95,
+    "beliefs": [
+      {
+        "belief_id": "execution:0",
+        "text": "create_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:0",
+        "confidence": 1.0,
+        "updated_tick": 0,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:1",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:1",
+        "confidence": 1.0,
+        "updated_tick": 1,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:2",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:2",
+        "confidence": 1.0,
+        "updated_tick": 2,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000005",
+        "text": "As a researcher, I support the proposal about The university is considering extending library opening hours.. My contribution #1: let us compare benefits and concerns.",
+        "source": "observation",
+        "source_id": "post_000005",
+        "confidence": 0.5,
+        "updated_tick": 2,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:3",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:3",
+        "confidence": 1.0,
+        "updated_tick": 3,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000003",
+        "text": "As a librarian, I oppose the proposal about The university is considering extending library opening hours.. My contribution #1: let us compare benefits and concerns.",
+        "source": "observation",
+        "source_id": "post_000003",
+        "confidence": 0.5,
+        "updated_tick": 3,
+        "author_id": "agent_1",
+        "stance": -1.0
+      },
+      {
+        "belief_id": "post:post_000019",
+        "text": "On The university is considering extending library opening hours., I oppose this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000019",
+        "confidence": 0.5,
+        "updated_tick": 3,
+        "author_id": "agent_1",
+        "stance": -1.0
+      },
+      {
+        "belief_id": "execution:4",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:4",
+        "confidence": 1.0,
+        "updated_tick": 4,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000013",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000013",
+        "confidence": 0.5,
+        "updated_tick": 4,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000025",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I am considering the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000025",
+        "confidence": 0.5,
+        "updated_tick": 4,
+        "author_id": "agent_2",
+        "stance": null
+      },
+      {
+        "belief_id": "execution:5",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:5",
+        "confidence": 1.0,
+        "updated_tick": 5,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000023",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I am considering the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000023",
+        "confidence": 0.5,
+        "updated_tick": 5,
+        "author_id": "agent_1",
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000033",
+        "text": "On The university is considering extending library opening hours., I am considering this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000033",
+        "confidence": 0.5,
+        "updated_tick": 5,
+        "author_id": "agent_2",
+        "stance": null
+      },
+      {
+        "belief_id": "execution:6",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:6",
+        "confidence": 1.0,
+        "updated_tick": 6,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000031",
+        "text": "On The university is considering extending library opening hours., I am considering this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000031",
+        "confidence": 0.5,
+        "updated_tick": 6,
+        "author_id": "agent_1",
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000049",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000049",
+        "confidence": 0.5,
+        "updated_tick": 6,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:7",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:7",
+        "confidence": 1.0,
+        "updated_tick": 7,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000045",
+        "text": "On The university is considering extending library opening hours., I am considering this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000045",
+        "confidence": 0.5,
+        "updated_tick": 7,
+        "author_id": "agent_2",
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000053",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000053",
+        "confidence": 0.5,
+        "updated_tick": 7,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:8",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:8",
+        "confidence": 1.0,
+        "updated_tick": 8,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000051",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000051",
+        "confidence": 0.5,
+        "updated_tick": 8,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000067",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000067",
+        "confidence": 0.5,
+        "updated_tick": 8,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:9",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:9",
+        "confidence": 1.0,
+        "updated_tick": 9,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000061",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000061",
+        "confidence": 0.5,
+        "updated_tick": 9,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000077",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000077",
+        "confidence": 0.5,
+        "updated_tick": 9,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:10",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:10",
+        "confidence": 1.0,
+        "updated_tick": 10,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000075",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000075",
+        "confidence": 0.5,
+        "updated_tick": 10,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000089",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000089",
+        "confidence": 0.5,
+        "updated_tick": 10,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:11",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:11",
+        "confidence": 1.0,
+        "updated_tick": 11,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000087",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000087",
+        "confidence": 0.5,
+        "updated_tick": 11,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000095",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000095",
+        "confidence": 0.5,
+        "updated_tick": 11,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:12",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:12",
+        "confidence": 1.0,
+        "updated_tick": 12,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000093",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000093",
+        "confidence": 0.5,
+        "updated_tick": 12,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000107",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000107",
+        "confidence": 0.5,
+        "updated_tick": 12,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:13",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:13",
+        "confidence": 1.0,
+        "updated_tick": 13,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000103",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000103",
+        "confidence": 0.5,
+        "updated_tick": 13,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000115",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000115",
+        "confidence": 0.5,
+        "updated_tick": 13,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:14",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:14",
+        "confidence": 1.0,
+        "updated_tick": 14,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000111",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000111",
+        "confidence": 0.5,
+        "updated_tick": 14,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000127",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000127",
+        "confidence": 0.5,
+        "updated_tick": 14,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000123",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000123",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000135",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000135",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000137",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000137",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000141",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000141",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000147",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000147",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:15",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_0:15",
+        "confidence": 1.0,
+        "updated_tick": 15,
+        "author_id": null,
+        "stance": null
+      }
+    ],
+    "current_goal": {
+      "goal_id": "agent_0:goal:0011",
+      "kind": "share_information",
+      "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+      "topic": "The university is considering extending library opening hours.",
+      "created_tick": 15,
+      "max_steps": 3,
+      "attempts": 1,
+      "status": "completed",
+      "plan": [
+        {
+          "step_id": "agent_0:goal:0011:step:1",
+          "description": "Share an observed contribution with my audience",
+          "action_types": [
+            "quote_post",
+            "repost"
+          ],
+          "completed": true,
+          "evidence_ids": [
+            "event_000158"
+          ]
+        }
+      ],
+      "finished_tick": 15,
+      "completion_reason": "executed_event_evidence"
+    },
+    "goal_history": [
+      {
+        "goal_id": "agent_0:goal:0001",
+        "kind": "start_discussion",
+        "description": "Publish my current view about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 0,
+        "max_steps": 3,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0001:step:1",
+            "description": "Publish my current view",
+            "action_types": [
+              "create_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000010"
+            ]
+          }
+        ],
+        "finished_tick": 0,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0002",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 1,
+        "max_steps": 3,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0002:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000016"
+            ]
+          },
+          {
+            "step_id": "agent_0:goal:0002:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000028"
+            ]
+          }
+        ],
+        "finished_tick": 2,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0003",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 3,
+        "max_steps": 3,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0003:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000040"
+            ]
+          }
+        ],
+        "finished_tick": 3,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0004",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 4,
+        "max_steps": 3,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0004:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000048"
+            ]
+          },
+          {
+            "step_id": "agent_0:goal:0004:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000056"
+            ]
+          }
+        ],
+        "finished_tick": 5,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0005",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 6,
+        "max_steps": 3,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0005:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000066"
+            ]
+          }
+        ],
+        "finished_tick": 6,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0006",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 7,
+        "max_steps": 3,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0006:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000074"
+            ]
+          },
+          {
+            "step_id": "agent_0:goal:0006:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000086"
+            ]
+          }
+        ],
+        "finished_tick": 8,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0007",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 9,
+        "max_steps": 3,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0007:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000098"
+            ]
+          }
+        ],
+        "finished_tick": 9,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0008",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 10,
+        "max_steps": 3,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0008:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000106"
+            ]
+          },
+          {
+            "step_id": "agent_0:goal:0008:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000118"
+            ]
+          }
+        ],
+        "finished_tick": 11,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0009",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 12,
+        "max_steps": 3,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0009:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000122"
+            ]
+          }
+        ],
+        "finished_tick": 12,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0010",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 13,
+        "max_steps": 3,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0010:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000134"
+            ]
+          },
+          {
+            "step_id": "agent_0:goal:0010:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000150"
+            ]
+          }
+        ],
+        "finished_tick": 14,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_0:goal:0011",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 15,
+        "max_steps": 3,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_0:goal:0011:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000158"
+            ]
+          }
+        ],
+        "finished_tick": 15,
+        "completion_reason": "executed_event_evidence"
+      }
+    ],
+    "goal_counter": 11,
+    "decision_count": 16,
+    "consecutive_failures": 0,
+    "architecture": "parallel",
+    "architecture_dwell": 12,
+    "last_updated_tick": 15,
+    "action_history": [
+      {
+        "tick": 0,
+        "action_type": "create_post",
+        "target_post_id": null,
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000010"
+        ]
+      },
+      {
+        "tick": 1,
+        "action_type": "reply",
+        "target_post_id": "post_000003",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000016"
+        ]
+      },
+      {
+        "tick": 2,
+        "action_type": "reply",
+        "target_post_id": "post_000005",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000028"
+        ]
+      },
+      {
+        "tick": 3,
+        "action_type": "quote_post",
+        "target_post_id": "post_000003",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000040"
+        ]
+      },
+      {
+        "tick": 4,
+        "action_type": "reply",
+        "target_post_id": "post_000013",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000048"
+        ]
+      },
+      {
+        "tick": 5,
+        "action_type": "reply",
+        "target_post_id": "post_000023",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000056"
+        ]
+      },
+      {
+        "tick": 6,
+        "action_type": "quote_post",
+        "target_post_id": "post_000031",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000066"
+        ]
+      },
+      {
+        "tick": 7,
+        "action_type": "reply",
+        "target_post_id": "post_000045",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000074"
+        ]
+      },
+      {
+        "tick": 8,
+        "action_type": "reply",
+        "target_post_id": "post_000051",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000086"
+        ]
+      },
+      {
+        "tick": 9,
+        "action_type": "quote_post",
+        "target_post_id": "post_000061",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000098"
+        ]
+      },
+      {
+        "tick": 10,
+        "action_type": "reply",
+        "target_post_id": "post_000075",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000106"
+        ]
+      },
+      {
+        "tick": 11,
+        "action_type": "reply",
+        "target_post_id": "post_000087",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000118"
+        ]
+      },
+      {
+        "tick": 12,
+        "action_type": "quote_post",
+        "target_post_id": "post_000093",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000122"
+        ]
+      },
+      {
+        "tick": 13,
+        "action_type": "reply",
+        "target_post_id": "post_000103",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000134"
+        ]
+      },
+      {
+        "tick": 14,
+        "action_type": "reply",
+        "target_post_id": "post_000111",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000150"
+        ]
+      },
+      {
+        "tick": 15,
+        "action_type": "quote_post",
+        "target_post_id": "post_000123",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000158"
+        ]
+      }
+    ]
+  },
+  "agent_1": {
+    "agent_id": "agent_1",
+    "topic": "The university is considering extending library opening hours.",
+    "profile": {
+      "role": "librarian",
+      "description": "Concerned about staffing and service quality"
+    },
+    "interests": [
+      "staffing",
+      "library"
+    ],
+    "forbidden_actions": [
+      "repost"
+    ],
+    "stance": 0.940186567448986,
+    "uncertainty": 0.45,
+    "beliefs": [
+      {
+        "belief_id": "execution:0",
+        "text": "create_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:0",
+        "confidence": 1.0,
+        "updated_tick": 0,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:1",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:1",
+        "confidence": 1.0,
+        "updated_tick": 1,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:2",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:2",
+        "confidence": 1.0,
+        "updated_tick": 2,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:3",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:3",
+        "confidence": 1.0,
+        "updated_tick": 3,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:4",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:4",
+        "confidence": 1.0,
+        "updated_tick": 4,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:5",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:5",
+        "confidence": 1.0,
+        "updated_tick": 5,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000005",
+        "text": "As a researcher, I support the proposal about The university is considering extending library opening hours.. My contribution #1: let us compare benefits and concerns.",
+        "source": "observation",
+        "source_id": "post_000005",
+        "confidence": 0.5,
+        "updated_tick": 5,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:6",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:6",
+        "confidence": 1.0,
+        "updated_tick": 6,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000013",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000013",
+        "confidence": 0.5,
+        "updated_tick": 6,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:7",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:7",
+        "confidence": 1.0,
+        "updated_tick": 7,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000025",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I am considering the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000025",
+        "confidence": 0.5,
+        "updated_tick": 7,
+        "author_id": "agent_2",
+        "stance": null
+      },
+      {
+        "belief_id": "execution:8",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:8",
+        "confidence": 1.0,
+        "updated_tick": 8,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000033",
+        "text": "On The university is considering extending library opening hours., I am considering this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000033",
+        "confidence": 0.5,
+        "updated_tick": 8,
+        "author_id": "agent_2",
+        "stance": null
+      },
+      {
+        "belief_id": "execution:9",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:9",
+        "confidence": 1.0,
+        "updated_tick": 9,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000045",
+        "text": "On The university is considering extending library opening hours., I am considering this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000045",
+        "confidence": 0.5,
+        "updated_tick": 9,
+        "author_id": "agent_2",
+        "stance": null
+      },
+      {
+        "belief_id": "execution:10",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:10",
+        "confidence": 1.0,
+        "updated_tick": 10,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000051",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000051",
+        "confidence": 0.5,
+        "updated_tick": 10,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:11",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:11",
+        "confidence": 1.0,
+        "updated_tick": 11,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000067",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000067",
+        "confidence": 0.5,
+        "updated_tick": 11,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:12",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:12",
+        "confidence": 1.0,
+        "updated_tick": 12,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000077",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000077",
+        "confidence": 0.5,
+        "updated_tick": 12,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:13",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:13",
+        "confidence": 1.0,
+        "updated_tick": 13,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000087",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000087",
+        "confidence": 0.5,
+        "updated_tick": 13,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:14",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:14",
+        "confidence": 1.0,
+        "updated_tick": 14,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000093",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000093",
+        "confidence": 0.5,
+        "updated_tick": 14,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000107",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000107",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000111",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000111",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000127",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000127",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000135",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_3, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000135",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000141",
+        "text": "Sharing @agent_3's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000141",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_2",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:15",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_1:15",
+        "confidence": 1.0,
+        "updated_tick": 15,
+        "author_id": null,
+        "stance": null
+      }
+    ],
+    "current_goal": {
+      "goal_id": "agent_1:goal:0012",
+      "kind": "exchange_views",
+      "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+      "topic": "The university is considering extending library opening hours.",
+      "created_tick": 15,
+      "max_steps": 4,
+      "attempts": 1,
+      "status": "active",
+      "plan": [
+        {
+          "step_id": "agent_1:goal:0012:step:1",
+          "description": "Respond to distinct observed contributions",
+          "action_types": [
+            "reply"
+          ],
+          "completed": true,
+          "evidence_ids": [
+            "event_000160"
+          ]
+        },
+        {
+          "step_id": "agent_1:goal:0012:step:2",
+          "description": "Respond to distinct observed contributions",
+          "action_types": [
+            "reply"
+          ],
+          "completed": false,
+          "evidence_ids": []
+        }
+      ],
+      "finished_tick": null,
+      "completion_reason": null
+    },
+    "goal_history": [
+      {
+        "goal_id": "agent_1:goal:0001",
+        "kind": "start_discussion",
+        "description": "Publish my current view about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 0,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0001:step:1",
+            "description": "Publish my current view",
+            "action_types": [
+              "create_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000004"
+            ]
+          }
+        ],
+        "finished_tick": 0,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0002",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 1,
+        "max_steps": 4,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0002:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000020"
+            ]
+          }
+        ],
+        "finished_tick": 1,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0003",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 2,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0003:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000024"
+            ]
+          }
+        ],
+        "finished_tick": 2,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0004",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 3,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0004:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000032"
+            ]
+          },
+          {
+            "step_id": "agent_1:goal:0004:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000050"
+            ]
+          }
+        ],
+        "finished_tick": 4,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0005",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 5,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0005:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000054"
+            ]
+          }
+        ],
+        "finished_tick": 5,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0006",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 6,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0006:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000062"
+            ]
+          },
+          {
+            "step_id": "agent_1:goal:0006:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000076"
+            ]
+          }
+        ],
+        "finished_tick": 7,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0007",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 8,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0007:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000090"
+            ]
+          }
+        ],
+        "finished_tick": 8,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0008",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 9,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0008:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000096"
+            ]
+          },
+          {
+            "step_id": "agent_1:goal:0008:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000104"
+            ]
+          }
+        ],
+        "finished_tick": 10,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0009",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 11,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0009:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000116"
+            ]
+          }
+        ],
+        "finished_tick": 11,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0010",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 12,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0010:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000124"
+            ]
+          },
+          {
+            "step_id": "agent_1:goal:0010:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000138"
+            ]
+          }
+        ],
+        "finished_tick": 13,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_1:goal:0011",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 14,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_1:goal:0011:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000148"
+            ]
+          }
+        ],
+        "finished_tick": 14,
+        "completion_reason": "executed_event_evidence"
+      }
+    ],
+    "goal_counter": 12,
+    "decision_count": 16,
+    "consecutive_failures": 0,
+    "architecture": "parallel",
+    "architecture_dwell": 10,
+    "last_updated_tick": 15,
+    "action_history": [
+      {
+        "tick": 0,
+        "action_type": "create_post",
+        "target_post_id": null,
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000004"
+        ]
+      },
+      {
+        "tick": 1,
+        "action_type": "reply",
+        "target_post_id": "post_000005",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000020"
+        ]
+      },
+      {
+        "tick": 2,
+        "action_type": "quote_post",
+        "target_post_id": "post_000005",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000024"
+        ]
+      },
+      {
+        "tick": 3,
+        "action_type": "reply",
+        "target_post_id": "post_000013",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000032"
+        ]
+      },
+      {
+        "tick": 4,
+        "action_type": "reply",
+        "target_post_id": "post_000025",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000050"
+        ]
+      },
+      {
+        "tick": 5,
+        "action_type": "quote_post",
+        "target_post_id": "post_000013",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000054"
+        ]
+      },
+      {
+        "tick": 6,
+        "action_type": "reply",
+        "target_post_id": "post_000033",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000062"
+        ]
+      },
+      {
+        "tick": 7,
+        "action_type": "reply",
+        "target_post_id": "post_000045",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000076"
+        ]
+      },
+      {
+        "tick": 8,
+        "action_type": "quote_post",
+        "target_post_id": "post_000045",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000090"
+        ]
+      },
+      {
+        "tick": 9,
+        "action_type": "reply",
+        "target_post_id": "post_000051",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000096"
+        ]
+      },
+      {
+        "tick": 10,
+        "action_type": "reply",
+        "target_post_id": "post_000067",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000104"
+        ]
+      },
+      {
+        "tick": 11,
+        "action_type": "quote_post",
+        "target_post_id": "post_000067",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000116"
+        ]
+      },
+      {
+        "tick": 12,
+        "action_type": "reply",
+        "target_post_id": "post_000087",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000124"
+        ]
+      },
+      {
+        "tick": 13,
+        "action_type": "reply",
+        "target_post_id": "post_000093",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000138"
+        ]
+      },
+      {
+        "tick": 14,
+        "action_type": "quote_post",
+        "target_post_id": "post_000093",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000148"
+        ]
+      },
+      {
+        "tick": 15,
+        "action_type": "reply",
+        "target_post_id": "post_000111",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000160"
+        ]
+      }
+    ]
+  },
+  "agent_2": {
+    "agent_id": "agent_2",
+    "topic": "The university is considering extending library opening hours.",
+    "profile": {
+      "role": "researcher",
+      "description": "Interested in access to research resources"
+    },
+    "interests": [
+      "research",
+      "library"
+    ],
+    "forbidden_actions": [],
+    "stance": 0.7393102343398281,
+    "uncertainty": 0.95,
+    "beliefs": [
+      {
+        "belief_id": "execution:0",
+        "text": "create_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:0",
+        "confidence": 1.0,
+        "updated_tick": 0,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:1",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:1",
+        "confidence": 1.0,
+        "updated_tick": 1,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:2",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:2",
+        "confidence": 1.0,
+        "updated_tick": 2,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:3",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:3",
+        "confidence": 1.0,
+        "updated_tick": 3,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:4",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:4",
+        "confidence": 1.0,
+        "updated_tick": 4,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:5",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:5",
+        "confidence": 1.0,
+        "updated_tick": 5,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000001",
+        "text": "As a commuter, I oppose the proposal about The university is considering extending library opening hours.. My contribution #1: let us compare benefits and concerns.",
+        "source": "observation",
+        "source_id": "post_000001",
+        "confidence": 0.5,
+        "updated_tick": 5,
+        "author_id": "agent_3",
+        "stance": -1.0
+      },
+      {
+        "belief_id": "execution:6",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:6",
+        "confidence": 1.0,
+        "updated_tick": 6,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000011",
+        "text": "On The university is considering extending library opening hours., I am considering this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000011",
+        "confidence": 0.5,
+        "updated_tick": 6,
+        "author_id": "agent_3",
+        "stance": null
+      },
+      {
+        "belief_id": "execution:7",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:7",
+        "confidence": 1.0,
+        "updated_tick": 7,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000021",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000021",
+        "confidence": 0.5,
+        "updated_tick": 7,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:8",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:8",
+        "confidence": 1.0,
+        "updated_tick": 8,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000035",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000035",
+        "confidence": 0.5,
+        "updated_tick": 8,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:9",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:9",
+        "confidence": 1.0,
+        "updated_tick": 9,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000043",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000043",
+        "confidence": 0.5,
+        "updated_tick": 9,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:10",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:10",
+        "confidence": 1.0,
+        "updated_tick": 10,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000057",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000057",
+        "confidence": 0.5,
+        "updated_tick": 10,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:11",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:11",
+        "confidence": 1.0,
+        "updated_tick": 11,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000063",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000063",
+        "confidence": 0.5,
+        "updated_tick": 11,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:12",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:12",
+        "confidence": 1.0,
+        "updated_tick": 12,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000079",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000079",
+        "confidence": 0.5,
+        "updated_tick": 12,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:13",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:13",
+        "confidence": 1.0,
+        "updated_tick": 13,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000083",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000083",
+        "confidence": 0.5,
+        "updated_tick": 13,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:14",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:14",
+        "confidence": 1.0,
+        "updated_tick": 14,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000099",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000099",
+        "confidence": 0.5,
+        "updated_tick": 14,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000101",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000101",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000113",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000113",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000125",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000125",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000131",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000131",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000145",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000145",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:15",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_2:15",
+        "confidence": 1.0,
+        "updated_tick": 15,
+        "author_id": null,
+        "stance": null
+      }
+    ],
+    "current_goal": {
+      "goal_id": "agent_2:goal:0012",
+      "kind": "exchange_views",
+      "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+      "topic": "The university is considering extending library opening hours.",
+      "created_tick": 15,
+      "max_steps": 4,
+      "attempts": 1,
+      "status": "active",
+      "plan": [
+        {
+          "step_id": "agent_2:goal:0012:step:1",
+          "description": "Respond to distinct observed contributions",
+          "action_types": [
+            "reply"
+          ],
+          "completed": true,
+          "evidence_ids": [
+            "event_000154"
+          ]
+        },
+        {
+          "step_id": "agent_2:goal:0012:step:2",
+          "description": "Respond to distinct observed contributions",
+          "action_types": [
+            "reply"
+          ],
+          "completed": false,
+          "evidence_ids": []
+        }
+      ],
+      "finished_tick": null,
+      "completion_reason": null
+    },
+    "goal_history": [
+      {
+        "goal_id": "agent_2:goal:0001",
+        "kind": "start_discussion",
+        "description": "Publish my current view about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 0,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0001:step:1",
+            "description": "Publish my current view",
+            "action_types": [
+              "create_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000006"
+            ]
+          }
+        ],
+        "finished_tick": 0,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0002",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 1,
+        "max_steps": 4,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0002:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000014"
+            ]
+          }
+        ],
+        "finished_tick": 1,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0003",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 2,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0003:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000026"
+            ]
+          }
+        ],
+        "finished_tick": 2,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0004",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 3,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0004:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000034"
+            ]
+          },
+          {
+            "step_id": "agent_2:goal:0004:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000046"
+            ]
+          }
+        ],
+        "finished_tick": 4,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0005",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 5,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0005:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000052"
+            ]
+          }
+        ],
+        "finished_tick": 5,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0006",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 6,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0006:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000068"
+            ]
+          },
+          {
+            "step_id": "agent_2:goal:0006:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000078"
+            ]
+          }
+        ],
+        "finished_tick": 7,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0007",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 8,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0007:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000088"
+            ]
+          }
+        ],
+        "finished_tick": 8,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0008",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 9,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0008:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000094"
+            ]
+          },
+          {
+            "step_id": "agent_2:goal:0008:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000108"
+            ]
+          }
+        ],
+        "finished_tick": 10,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0009",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 11,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0009:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000112"
+            ]
+          }
+        ],
+        "finished_tick": 11,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0010",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 12,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0010:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000128"
+            ]
+          },
+          {
+            "step_id": "agent_2:goal:0010:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000136"
+            ]
+          }
+        ],
+        "finished_tick": 13,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_2:goal:0011",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 14,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_2:goal:0011:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000142"
+            ]
+          }
+        ],
+        "finished_tick": 14,
+        "completion_reason": "executed_event_evidence"
+      }
+    ],
+    "goal_counter": 12,
+    "decision_count": 16,
+    "consecutive_failures": 0,
+    "architecture": "parallel",
+    "architecture_dwell": 10,
+    "last_updated_tick": 15,
+    "action_history": [
+      {
+        "tick": 0,
+        "action_type": "create_post",
+        "target_post_id": null,
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000006"
+        ]
+      },
+      {
+        "tick": 1,
+        "action_type": "reply",
+        "target_post_id": "post_000001",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000014"
+        ]
+      },
+      {
+        "tick": 2,
+        "action_type": "quote_post",
+        "target_post_id": "post_000001",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000026"
+        ]
+      },
+      {
+        "tick": 3,
+        "action_type": "reply",
+        "target_post_id": "post_000011",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000034"
+        ]
+      },
+      {
+        "tick": 4,
+        "action_type": "reply",
+        "target_post_id": "post_000021",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000046"
+        ]
+      },
+      {
+        "tick": 5,
+        "action_type": "quote_post",
+        "target_post_id": "post_000011",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000052"
+        ]
+      },
+      {
+        "tick": 6,
+        "action_type": "reply",
+        "target_post_id": "post_000035",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000068"
+        ]
+      },
+      {
+        "tick": 7,
+        "action_type": "reply",
+        "target_post_id": "post_000043",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000078"
+        ]
+      },
+      {
+        "tick": 8,
+        "action_type": "quote_post",
+        "target_post_id": "post_000043",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000088"
+        ]
+      },
+      {
+        "tick": 9,
+        "action_type": "reply",
+        "target_post_id": "post_000057",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000094"
+        ]
+      },
+      {
+        "tick": 10,
+        "action_type": "reply",
+        "target_post_id": "post_000063",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000108"
+        ]
+      },
+      {
+        "tick": 11,
+        "action_type": "quote_post",
+        "target_post_id": "post_000063",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000112"
+        ]
+      },
+      {
+        "tick": 12,
+        "action_type": "reply",
+        "target_post_id": "post_000083",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000128"
+        ]
+      },
+      {
+        "tick": 13,
+        "action_type": "reply",
+        "target_post_id": "post_000099",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000136"
+        ]
+      },
+      {
+        "tick": 14,
+        "action_type": "quote_post",
+        "target_post_id": "post_000099",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000142"
+        ]
+      },
+      {
+        "tick": 15,
+        "action_type": "reply",
+        "target_post_id": "post_000101",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000154"
+        ]
+      }
+    ]
+  },
+  "agent_3": {
+    "agent_id": "agent_3",
+    "topic": "The university is considering extending library opening hours.",
+    "profile": {
+      "role": "commuter",
+      "description": "Interested in safe travel after dark"
+    },
+    "interests": [
+      "safety",
+      "hours"
+    ],
+    "forbidden_actions": [],
+    "stance": 0.9542603162845187,
+    "uncertainty": 0.45,
+    "beliefs": [
+      {
+        "belief_id": "execution:0",
+        "text": "create_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:0",
+        "confidence": 1.0,
+        "updated_tick": 0,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:1",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:1",
+        "confidence": 1.0,
+        "updated_tick": 1,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:2",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:2",
+        "confidence": 1.0,
+        "updated_tick": 2,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:3",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:3",
+        "confidence": 1.0,
+        "updated_tick": 3,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:4",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:4",
+        "confidence": 1.0,
+        "updated_tick": 4,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:5",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:5",
+        "confidence": 1.0,
+        "updated_tick": 5,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000009",
+        "text": "As a student, I support the proposal about The university is considering extending library opening hours.. My contribution #1: let us compare benefits and concerns.",
+        "source": "observation",
+        "source_id": "post_000009",
+        "confidence": 0.5,
+        "updated_tick": 5,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:6",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:6",
+        "confidence": 1.0,
+        "updated_tick": 6,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000015",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_1, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000015",
+        "confidence": 0.5,
+        "updated_tick": 6,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:7",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:7",
+        "confidence": 1.0,
+        "updated_tick": 7,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000027",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000027",
+        "confidence": 0.5,
+        "updated_tick": 7,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:8",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:8",
+        "confidence": 1.0,
+        "updated_tick": 8,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000039",
+        "text": "Sharing @agent_1's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000039",
+        "confidence": 0.5,
+        "updated_tick": 8,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:9",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:9",
+        "confidence": 1.0,
+        "updated_tick": 9,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000047",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000047",
+        "confidence": 0.5,
+        "updated_tick": 9,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:10",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:10",
+        "confidence": 1.0,
+        "updated_tick": 10,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000055",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_1, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000055",
+        "confidence": 0.5,
+        "updated_tick": 10,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:11",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:11",
+        "confidence": 1.0,
+        "updated_tick": 11,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000065",
+        "text": "Sharing @agent_1's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000065",
+        "confidence": 0.5,
+        "updated_tick": 11,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:12",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:12",
+        "confidence": 1.0,
+        "updated_tick": 12,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000073",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000073",
+        "confidence": 0.5,
+        "updated_tick": 12,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:13",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:13",
+        "confidence": 1.0,
+        "updated_tick": 13,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000085",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000085",
+        "confidence": 0.5,
+        "updated_tick": 13,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:14",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:14",
+        "confidence": 1.0,
+        "updated_tick": 14,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000097",
+        "text": "Sharing @agent_1's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000097",
+        "confidence": 0.5,
+        "updated_tick": 14,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000105",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_1, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000105",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000117",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000117",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000121",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000121",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000133",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_1, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000133",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000149",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000149",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_0",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:15",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_3:15",
+        "confidence": 1.0,
+        "updated_tick": 15,
+        "author_id": null,
+        "stance": null
+      }
+    ],
+    "current_goal": {
+      "goal_id": "agent_3:goal:0012",
+      "kind": "exchange_views",
+      "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+      "topic": "The university is considering extending library opening hours.",
+      "created_tick": 15,
+      "max_steps": 4,
+      "attempts": 1,
+      "status": "active",
+      "plan": [
+        {
+          "step_id": "agent_3:goal:0012:step:1",
+          "description": "Respond to distinct observed contributions",
+          "action_types": [
+            "reply"
+          ],
+          "completed": true,
+          "evidence_ids": [
+            "event_000152"
+          ]
+        },
+        {
+          "step_id": "agent_3:goal:0012:step:2",
+          "description": "Respond to distinct observed contributions",
+          "action_types": [
+            "reply"
+          ],
+          "completed": false,
+          "evidence_ids": []
+        }
+      ],
+      "finished_tick": null,
+      "completion_reason": null
+    },
+    "goal_history": [
+      {
+        "goal_id": "agent_3:goal:0001",
+        "kind": "start_discussion",
+        "description": "Publish my current view about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 0,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0001:step:1",
+            "description": "Publish my current view",
+            "action_types": [
+              "create_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000002"
+            ]
+          }
+        ],
+        "finished_tick": 0,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0002",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 1,
+        "max_steps": 4,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0002:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000012"
+            ]
+          }
+        ],
+        "finished_tick": 1,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0003",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 2,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0003:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000022"
+            ]
+          }
+        ],
+        "finished_tick": 2,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0004",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 3,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0004:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000036"
+            ]
+          },
+          {
+            "step_id": "agent_3:goal:0004:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000044"
+            ]
+          }
+        ],
+        "finished_tick": 4,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0005",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 5,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0005:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000058"
+            ]
+          }
+        ],
+        "finished_tick": 5,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0006",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 6,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0006:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000064"
+            ]
+          },
+          {
+            "step_id": "agent_3:goal:0006:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000080"
+            ]
+          }
+        ],
+        "finished_tick": 7,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0007",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 8,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0007:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000084"
+            ]
+          }
+        ],
+        "finished_tick": 8,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0008",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 9,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0008:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000100"
+            ]
+          },
+          {
+            "step_id": "agent_3:goal:0008:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000102"
+            ]
+          }
+        ],
+        "finished_tick": 10,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0009",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 11,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0009:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000114"
+            ]
+          }
+        ],
+        "finished_tick": 11,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0010",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 12,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0010:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000126"
+            ]
+          },
+          {
+            "step_id": "agent_3:goal:0010:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000132"
+            ]
+          }
+        ],
+        "finished_tick": 13,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_3:goal:0011",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 14,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_3:goal:0011:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000146"
+            ]
+          }
+        ],
+        "finished_tick": 14,
+        "completion_reason": "executed_event_evidence"
+      }
+    ],
+    "goal_counter": 12,
+    "decision_count": 16,
+    "consecutive_failures": 0,
+    "architecture": "parallel",
+    "architecture_dwell": 10,
+    "last_updated_tick": 15,
+    "action_history": [
+      {
+        "tick": 0,
+        "action_type": "create_post",
+        "target_post_id": null,
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000002"
+        ]
+      },
+      {
+        "tick": 1,
+        "action_type": "reply",
+        "target_post_id": "post_000009",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000012"
+        ]
+      },
+      {
+        "tick": 2,
+        "action_type": "quote_post",
+        "target_post_id": "post_000009",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000022"
+        ]
+      },
+      {
+        "tick": 3,
+        "action_type": "reply",
+        "target_post_id": "post_000015",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000036"
+        ]
+      },
+      {
+        "tick": 4,
+        "action_type": "reply",
+        "target_post_id": "post_000027",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000044"
+        ]
+      },
+      {
+        "tick": 5,
+        "action_type": "quote_post",
+        "target_post_id": "post_000015",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000058"
+        ]
+      },
+      {
+        "tick": 6,
+        "action_type": "reply",
+        "target_post_id": "post_000039",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000064"
+        ]
+      },
+      {
+        "tick": 7,
+        "action_type": "reply",
+        "target_post_id": "post_000047",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000080"
+        ]
+      },
+      {
+        "tick": 8,
+        "action_type": "quote_post",
+        "target_post_id": "post_000039",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000084"
+        ]
+      },
+      {
+        "tick": 9,
+        "action_type": "reply",
+        "target_post_id": "post_000055",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000100"
+        ]
+      },
+      {
+        "tick": 10,
+        "action_type": "reply",
+        "target_post_id": "post_000065",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000102"
+        ]
+      },
+      {
+        "tick": 11,
+        "action_type": "quote_post",
+        "target_post_id": "post_000065",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000114"
+        ]
+      },
+      {
+        "tick": 12,
+        "action_type": "reply",
+        "target_post_id": "post_000073",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000126"
+        ]
+      },
+      {
+        "tick": 13,
+        "action_type": "reply",
+        "target_post_id": "post_000085",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000132"
+        ]
+      },
+      {
+        "tick": 14,
+        "action_type": "quote_post",
+        "target_post_id": "post_000097",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000146"
+        ]
+      },
+      {
+        "tick": 15,
+        "action_type": "reply",
+        "target_post_id": "post_000105",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000152"
+        ]
+      }
+    ]
+  },
+  "agent_4": {
+    "agent_id": "agent_4",
+    "topic": "The university is considering extending library opening hours.",
+    "profile": {
+      "role": "student representative",
+      "description": "Wants to hear contrasting perspectives"
+    },
+    "interests": [
+      "library",
+      "cost"
+    ],
+    "forbidden_actions": [],
+    "stance": 0.5945738416226306,
+    "uncertainty": 0.95,
+    "beliefs": [
+      {
+        "belief_id": "execution:0",
+        "text": "create_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:0",
+        "confidence": 1.0,
+        "updated_tick": 0,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:1",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:1",
+        "confidence": 1.0,
+        "updated_tick": 1,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "execution:2",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:2",
+        "confidence": 1.0,
+        "updated_tick": 2,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000003",
+        "text": "As a librarian, I oppose the proposal about The university is considering extending library opening hours.. My contribution #1: let us compare benefits and concerns.",
+        "source": "observation",
+        "source_id": "post_000003",
+        "confidence": 0.5,
+        "updated_tick": 2,
+        "author_id": "agent_1",
+        "stance": -1.0
+      },
+      {
+        "belief_id": "execution:3",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:3",
+        "confidence": 1.0,
+        "updated_tick": 3,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000001",
+        "text": "As a commuter, I oppose the proposal about The university is considering extending library opening hours.. My contribution #1: let us compare benefits and concerns.",
+        "source": "observation",
+        "source_id": "post_000001",
+        "confidence": 0.5,
+        "updated_tick": 3,
+        "author_id": "agent_3",
+        "stance": -1.0
+      },
+      {
+        "belief_id": "post:post_000019",
+        "text": "On The university is considering extending library opening hours., I oppose this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000019",
+        "confidence": 0.5,
+        "updated_tick": 3,
+        "author_id": "agent_1",
+        "stance": -1.0
+      },
+      {
+        "belief_id": "execution:4",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:4",
+        "confidence": 1.0,
+        "updated_tick": 4,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000011",
+        "text": "On The university is considering extending library opening hours., I am considering this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000011",
+        "confidence": 0.5,
+        "updated_tick": 4,
+        "author_id": "agent_3",
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000023",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I am considering the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000023",
+        "confidence": 0.5,
+        "updated_tick": 4,
+        "author_id": "agent_1",
+        "stance": null
+      },
+      {
+        "belief_id": "execution:5",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:5",
+        "confidence": 1.0,
+        "updated_tick": 5,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000021",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000021",
+        "confidence": 0.5,
+        "updated_tick": 5,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000035",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000035",
+        "confidence": 0.5,
+        "updated_tick": 5,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:6",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:6",
+        "confidence": 1.0,
+        "updated_tick": 6,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000031",
+        "text": "On The university is considering extending library opening hours., I am considering this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000031",
+        "confidence": 0.5,
+        "updated_tick": 6,
+        "author_id": "agent_1",
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000049",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000049",
+        "confidence": 0.5,
+        "updated_tick": 6,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:7",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:7",
+        "confidence": 1.0,
+        "updated_tick": 7,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000043",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000043",
+        "confidence": 0.5,
+        "updated_tick": 7,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000057",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000057",
+        "confidence": 0.5,
+        "updated_tick": 7,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:8",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:8",
+        "confidence": 1.0,
+        "updated_tick": 8,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000053",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000053",
+        "confidence": 0.5,
+        "updated_tick": 8,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000063",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000063",
+        "confidence": 0.5,
+        "updated_tick": 8,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:9",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:9",
+        "confidence": 1.0,
+        "updated_tick": 9,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000061",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000061",
+        "confidence": 0.5,
+        "updated_tick": 9,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000079",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000079",
+        "confidence": 0.5,
+        "updated_tick": 9,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:10",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:10",
+        "confidence": 1.0,
+        "updated_tick": 10,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000075",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000075",
+        "confidence": 0.5,
+        "updated_tick": 10,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000089",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000089",
+        "confidence": 0.5,
+        "updated_tick": 10,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:11",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:11",
+        "confidence": 1.0,
+        "updated_tick": 11,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000083",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000083",
+        "confidence": 0.5,
+        "updated_tick": 11,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000099",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000099",
+        "confidence": 0.5,
+        "updated_tick": 11,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:12",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:12",
+        "confidence": 1.0,
+        "updated_tick": 12,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000095",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000095",
+        "confidence": 0.5,
+        "updated_tick": 12,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000103",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000103",
+        "confidence": 0.5,
+        "updated_tick": 12,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:13",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:13",
+        "confidence": 1.0,
+        "updated_tick": 13,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000101",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000101",
+        "confidence": 0.5,
+        "updated_tick": 13,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000115",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000115",
+        "confidence": 0.5,
+        "updated_tick": 13,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:14",
+        "text": "reply: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:14",
+        "confidence": 1.0,
+        "updated_tick": 14,
+        "author_id": null,
+        "stance": null
+      },
+      {
+        "belief_id": "post:post_000113",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000113",
+        "confidence": 0.5,
+        "updated_tick": 14,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000125",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000125",
+        "confidence": 0.5,
+        "updated_tick": 14,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000123",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000123",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000131",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_0, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000131",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000137",
+        "text": "On The university is considering extending library opening hours., I support this proposal. @agent_2, which practical consequences should we examine?",
+        "source": "observation",
+        "source_id": "post_000137",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000145",
+        "text": "Sharing @agent_0's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000145",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_3",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "post:post_000147",
+        "text": "Sharing @agent_2's contribution about The university is considering extending library opening hours.; I support the proposal and invite other perspectives.",
+        "source": "observation",
+        "source_id": "post_000147",
+        "confidence": 0.5,
+        "updated_tick": 15,
+        "author_id": "agent_1",
+        "stance": 1.0
+      },
+      {
+        "belief_id": "execution:15",
+        "text": "quote_post: success=True",
+        "source": "execution",
+        "source_id": "result:agent_4:15",
+        "confidence": 1.0,
+        "updated_tick": 15,
+        "author_id": null,
+        "stance": null
+      }
+    ],
+    "current_goal": {
+      "goal_id": "agent_4:goal:0011",
+      "kind": "share_information",
+      "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+      "topic": "The university is considering extending library opening hours.",
+      "created_tick": 15,
+      "max_steps": 2,
+      "attempts": 1,
+      "status": "completed",
+      "plan": [
+        {
+          "step_id": "agent_4:goal:0011:step:1",
+          "description": "Share an observed contribution with my audience",
+          "action_types": [
+            "quote_post",
+            "repost"
+          ],
+          "completed": true,
+          "evidence_ids": [
+            "event_000156"
+          ]
+        }
+      ],
+      "finished_tick": 15,
+      "completion_reason": "executed_event_evidence"
+    },
+    "goal_history": [
+      {
+        "goal_id": "agent_4:goal:0001",
+        "kind": "start_discussion",
+        "description": "Publish my current view about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 0,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0001:step:1",
+            "description": "Publish my current view",
+            "action_types": [
+              "create_post"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000008"
+            ]
+          }
+        ],
+        "finished_tick": 0,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0002",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 1,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0002:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000018"
+            ]
+          },
+          {
+            "step_id": "agent_4:goal:0002:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000030"
+            ]
+          }
+        ],
+        "finished_tick": 2,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0003",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 3,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0003:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000038"
+            ]
+          }
+        ],
+        "finished_tick": 3,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0004",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 4,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0004:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000042"
+            ]
+          },
+          {
+            "step_id": "agent_4:goal:0004:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000060"
+            ]
+          }
+        ],
+        "finished_tick": 5,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0005",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 6,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0005:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000070"
+            ]
+          }
+        ],
+        "finished_tick": 6,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0006",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 7,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0006:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000072"
+            ]
+          },
+          {
+            "step_id": "agent_4:goal:0006:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000082"
+            ]
+          }
+        ],
+        "finished_tick": 8,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0007",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 9,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0007:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000092"
+            ]
+          }
+        ],
+        "finished_tick": 9,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0008",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 10,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0008:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000110"
+            ]
+          },
+          {
+            "step_id": "agent_4:goal:0008:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000120"
+            ]
+          }
+        ],
+        "finished_tick": 11,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0009",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 12,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0009:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000130"
+            ]
+          }
+        ],
+        "finished_tick": 12,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0010",
+        "kind": "exchange_views",
+        "description": "Respond to distinct observed contributions about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 13,
+        "max_steps": 4,
+        "attempts": 2,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0010:step:1",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000140"
+            ]
+          },
+          {
+            "step_id": "agent_4:goal:0010:step:2",
+            "description": "Respond to distinct observed contributions",
+            "action_types": [
+              "reply"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000144"
+            ]
+          }
+        ],
+        "finished_tick": 14,
+        "completion_reason": "executed_event_evidence"
+      },
+      {
+        "goal_id": "agent_4:goal:0011",
+        "kind": "share_information",
+        "description": "Share an observed contribution with my audience about The university is considering extending library opening hours.",
+        "topic": "The university is considering extending library opening hours.",
+        "created_tick": 15,
+        "max_steps": 2,
+        "attempts": 1,
+        "status": "completed",
+        "plan": [
+          {
+            "step_id": "agent_4:goal:0011:step:1",
+            "description": "Share an observed contribution with my audience",
+            "action_types": [
+              "quote_post",
+              "repost"
+            ],
+            "completed": true,
+            "evidence_ids": [
+              "event_000156"
+            ]
+          }
+        ],
+        "finished_tick": 15,
+        "completion_reason": "executed_event_evidence"
+      }
+    ],
+    "goal_counter": 11,
+    "decision_count": 16,
+    "consecutive_failures": 0,
+    "architecture": "parallel",
+    "architecture_dwell": 12,
+    "last_updated_tick": 15,
+    "action_history": [
+      {
+        "tick": 0,
+        "action_type": "create_post",
+        "target_post_id": null,
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000008"
+        ]
+      },
+      {
+        "tick": 1,
+        "action_type": "reply",
+        "target_post_id": "post_000001",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000018"
+        ]
+      },
+      {
+        "tick": 2,
+        "action_type": "reply",
+        "target_post_id": "post_000003",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000030"
+        ]
+      },
+      {
+        "tick": 3,
+        "action_type": "quote_post",
+        "target_post_id": "post_000001",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000038"
+        ]
+      },
+      {
+        "tick": 4,
+        "action_type": "reply",
+        "target_post_id": "post_000011",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000042"
+        ]
+      },
+      {
+        "tick": 5,
+        "action_type": "reply",
+        "target_post_id": "post_000021",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000060"
+        ]
+      },
+      {
+        "tick": 6,
+        "action_type": "quote_post",
+        "target_post_id": "post_000031",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000070"
+        ]
+      },
+      {
+        "tick": 7,
+        "action_type": "reply",
+        "target_post_id": "post_000043",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000072"
+        ]
+      },
+      {
+        "tick": 8,
+        "action_type": "reply",
+        "target_post_id": "post_000053",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000082"
+        ]
+      },
+      {
+        "tick": 9,
+        "action_type": "quote_post",
+        "target_post_id": "post_000061",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000092"
+        ]
+      },
+      {
+        "tick": 10,
+        "action_type": "reply",
+        "target_post_id": "post_000075",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000110"
+        ]
+      },
+      {
+        "tick": 11,
+        "action_type": "reply",
+        "target_post_id": "post_000083",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000120"
+        ]
+      },
+      {
+        "tick": 12,
+        "action_type": "quote_post",
+        "target_post_id": "post_000095",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000130"
+        ]
+      },
+      {
+        "tick": 13,
+        "action_type": "reply",
+        "target_post_id": "post_000101",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000140"
+        ]
+      },
+      {
+        "tick": 14,
+        "action_type": "reply",
+        "target_post_id": "post_000113",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000144"
+        ]
+      },
+      {
+        "tick": 15,
+        "action_type": "quote_post",
+        "target_post_id": "post_000123",
+        "target_agent_id": null,
+        "success": true,
+        "event_ids": [
+          "event_000156"
+        ]
+      }
+    ]
+  }
+}

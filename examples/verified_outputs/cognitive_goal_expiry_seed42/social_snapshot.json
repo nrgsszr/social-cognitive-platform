@@ -1,0 +1,13 @@
+{
+  "agent_ids": [
+    "agent_0"
+  ],
+  "topology": {
+    "agent_0": []
+  },
+  "posts": [],
+  "likes": [],
+  "events": [],
+  "exposures": [],
+  "backend": "deterministic-reference"
+}

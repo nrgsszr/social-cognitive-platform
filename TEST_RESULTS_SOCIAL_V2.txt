@@ -1,0 +1,20 @@
+Social Cognitive Platform V2 verification
+Date: 2026-10-06
+
+pytest -q
+RESULT: 199 passed
+
+python -m compileall -q src tests run_social_simulation.py
+RESULT: passed
+
+ruff check src tests run_social_simulation.py
+RESULT: not run; ruff executable unavailable in sandbox
+
+mypy src
+RESULT: not run; mypy executable unavailable in sandbox
+
+Baseline:
+python run_social_simulation.py --config configs/social_v2_baseline.yaml --runs-root <temp>
+RESULT: completed; 5 configured IDs == 5 environment IDs; autonomous OASIS decisions = 0.
+
+Important limitation: real camel-oasis==0.2.5 could not be installed/acceptance-tested because the sandbox has no outbound package access. The delivered verified backend is deterministic-reference; strict backend='oasis' fails explicitly rather than faking integration.

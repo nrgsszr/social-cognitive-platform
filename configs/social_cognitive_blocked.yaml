@@ -1,0 +1,25 @@
+# Demonstrates expiry, not successful goals.
+experiment_id: cognitive_goal_expiry
+topic: Library opening hours
+environment:
+  backend: in_memory
+population:
+  size: 1
+  agent_ids:
+  - agent_0
+simulation:
+  ticks: 5
+  seed: 42
+  activation_order: shuffled
+cognitive_architecture:
+  enabled: true
+  mode: dynamic
+cognitive_goals:
+  max_steps_per_goal: 2
+social_actions:
+  create_post: false
+  reply: false
+  like: false
+  repost: false
+  quote_post: false
+  no_op: true

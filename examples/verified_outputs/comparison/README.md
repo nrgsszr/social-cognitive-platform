@@ -1,0 +1,1 @@
+The aggregate files summarize a verified 30-run experiment. Full per-run directories are not bundled here. Run run_cognitive_comparison.py to regenerate them; run_dir in paired_runs.csv is relative to that regenerated experiment directory.

@@ -1,0 +1,36 @@
+experiment_id: social_v2_baseline
+environment:
+  type: oasis_twitter
+  backend: auto
+  oasis_version: "0.2.5"
+population:
+  size: 5
+  agent_ids: [agent_0, agent_1, agent_2, agent_3, agent_4]
+  profiles: {}
+cognitive_architecture:
+  type: pipeline
+social_actions:
+  create_post: true
+  reply: true
+  like: true
+  repost: true
+  quote_post: true
+  follow: false
+  unfollow: false
+  no_op: true
+social_topology:
+  type: directed_static
+  dynamic: false
+  following:
+    agent_0: [agent_1, agent_2]
+    agent_1: [agent_2]
+    agent_2: [agent_3]
+    agent_3: [agent_0]
+    agent_4: [agent_1, agent_3]
+feed:
+  ranking: chronological
+  max_items: 50
+simulation:
+  ticks: 12
+  seed: 42
+topic: "The university is considering extending library opening hours."

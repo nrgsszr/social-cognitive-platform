@@ -1,0 +1,68 @@
+{
+  "action_validity_rate": 1.0,
+  "post_count": 0,
+  "reply_count": 0,
+  "like_count": 0,
+  "repost_count": 0,
+  "quote_count": 0,
+  "interaction_rate": 0.0,
+  "exposure_coverage": 0.0,
+  "reach_unique_agents": 0,
+  "attention_precision": {
+    "value": null,
+    "status": "not_applicable",
+    "requires": "scenario relevance labels"
+  },
+  "valuation_accuracy": {
+    "value": null,
+    "status": "not_applicable",
+    "requires": "reference valuation labels"
+  },
+  "mean_cognitive_latency_ms": 0.1787042000614747,
+  "llm_call_count": 0,
+  "token_usage": 0,
+  "cognition": {
+    "metric_version": "cognitive-v1",
+    "decisions": 5,
+    "goals_started": 3,
+    "goals_completed": 0,
+    "goals_expired": 2,
+    "goals_active_at_end": 1,
+    "goal_completion_rate_closed": 0.0,
+    "goal_completion_rate_started": 0.0,
+    "mean_decisions_per_completed_goal": null,
+    "execution_validity_rate": 1.0,
+    "goal_step_alignment_rate": 0.0,
+    "coordination_error_rate": 0.0,
+    "repeated_interactions": 0,
+    "architecture_switch_count": 0,
+    "architecture_usage": {
+      "feedback": 5
+    },
+    "parallel_branch_conflict_count": 0,
+    "feedback_review_count": 5,
+    "component_call_count": 35,
+    "mean_latency_ms": 0.1787042000614747,
+    "llm_call_count": 0,
+    "token_usage": 0,
+    "goal_budget_violations": 0,
+    "per_agent": {
+      "agent_0": {
+        "decisions": 5,
+        "goals_started": 3,
+        "goals_completed": 0,
+        "goals_expired": 2,
+        "architecture_switches": 0
+      }
+    },
+    "semantic_decision_quality": {
+      "value": null,
+      "status": "requires_independent_labels_or_human_ratings"
+    },
+    "semantic_behavioral_coherence": {
+      "value": null,
+      "status": "requires_independent_sequence_ratings"
+    },
+    "interpretation": "Operational goal success means verified social events, not persuasion, truth or welfare."
+  }
+}

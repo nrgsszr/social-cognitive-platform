@@ -1,0 +1,18 @@
+{
+  "platform": "Social Cognitive Platform V2",
+  "environment_backend": "deterministic-reference",
+  "oasis_autonomous_decision_calls": 0,
+  "configured_agent_ids": [
+    "agent_0"
+  ],
+  "environment_agent_ids": [
+    "agent_0"
+  ],
+  "metrics_file": "social_evaluation.json",
+  "cognitive_module_enabled": true,
+  "architecture_mode": "dynamic",
+  "decision_backend": "RuleBasedDecisionComponents",
+  "goal_generator": "rule_based_contextual",
+  "llm_used": false,
+  "cognitive_contract_version": "1.0"
+}

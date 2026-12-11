@@ -1,0 +1,144 @@
+# Configure a topic and initial conditions; agents generate their own operational goals.
+experiment_id: social_cognitive_fixed
+environment:
+  type: oasis_twitter
+  backend: in_memory
+  oasis_version: 0.2.5
+population:
+  size: 5
+  agent_ids:
+  - agent_0
+  - agent_1
+  - agent_2
+  - agent_3
+  - agent_4
+  profiles:
+    agent_0:
+      role: student
+      description: Often studies after evening classes
+    agent_1:
+      role: librarian
+      description: Concerned about staffing and service quality
+    agent_2:
+      role: researcher
+      description: Interested in access to research resources
+    agent_3:
+      role: commuter
+      description: Interested in safe travel after dark
+    agent_4:
+      role: student representative
+      description: Wants to hear contrasting perspectives
+cognitive_architecture:
+  enabled: true
+  type: pipeline
+  mode: fixed
+  allowed:
+  - pipeline
+  - parallel
+  - feedback
+  - hierarchical
+  min_dwell_steps: 2
+  failure_threshold: 1
+  uncertainty_threshold: 0.7
+  feed_load_threshold: 6
+  feedback_max_passes: 2
+social_actions:
+  create_post: true
+  reply: true
+  like: true
+  repost: true
+  quote_post: true
+  follow: false
+  unfollow: false
+  no_op: true
+social_topology:
+  type: directed_static
+  dynamic: false
+  following:
+    agent_0:
+    - agent_1
+    - agent_2
+    agent_1:
+    - agent_2
+    agent_2:
+    - agent_3
+    agent_3:
+    - agent_0
+    agent_4:
+    - agent_1
+    - agent_3
+feed:
+  ranking: chronological
+  max_items: 50
+simulation:
+  ticks: 16
+  seed: 42
+  activation_order: shuffled
+topic: The university is considering extending library opening hours.
+cognitive_processing:
+  attention_limit: 5
+  memory_limit: 8
+  memory_capacity: 128
+  belief_capacity: 64
+  goal_weight: 0.6
+  relevance_weight: 0.25
+  social_weight: 0.15
+cognitive_goals:
+  max_steps_per_goal: 4
+  interaction_steps: 2
+  max_goal_history: 100
+  step_budgets:
+    start_discussion: 2
+    exchange_views: 4
+    share_information: 2
+    acknowledge: 3
+    wait: 2
+cognitive_initial_states:
+  agent_0:
+    stance: 0.8
+    uncertainty: 0.5
+    interests:
+    - library
+    - hours
+    - study
+    max_goal_steps: 3
+  agent_1:
+    stance: -0.7
+    uncertainty: 0.7
+    interests:
+    - staffing
+    - library
+    forbidden_actions:
+    - repost
+  agent_2:
+    stance: 0.6
+    uncertainty: 0.4
+    interests:
+    - research
+    - library
+  agent_3:
+    stance: -0.3
+    uncertainty: 0.8
+    interests:
+    - safety
+    - hours
+  agent_4:
+    stance: 0.0
+    uncertainty: 0.9
+    interests:
+    - library
+    - cost
+cognitive_benchmark:
+  seeds:
+  - 11
+  - 23
+  - 37
+  - 53
+  - 71
+  - 89
+  modes:
+  - pipeline
+  - parallel
+  - feedback
+  - hierarchical
+  - dynamic

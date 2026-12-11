@@ -1,0 +1,90 @@
+{
+  "experiment_id": "cognitive_goal_expiry",
+  "environment": {
+    "type": "oasis_twitter",
+    "backend": "in_memory",
+    "oasis_version": "0.2.5"
+  },
+  "population": {
+    "size": 1,
+    "agent_ids": [
+      "agent_0"
+    ],
+    "profiles": {}
+  },
+  "cognitive_architecture": {
+    "enabled": true,
+    "type": "pipeline",
+    "mode": "dynamic",
+    "allowed": [
+      "pipeline",
+      "parallel",
+      "feedback",
+      "hierarchical"
+    ],
+    "min_dwell_steps": 2,
+    "failure_threshold": 1,
+    "uncertainty_threshold": 0.65,
+    "feed_load_threshold": 6,
+    "feedback_max_passes": 2
+  },
+  "cognitive_processing": {
+    "attention_limit": 5,
+    "memory_limit": 8,
+    "memory_capacity": 128,
+    "belief_capacity": 64,
+    "goal_weight": 0.6,
+    "relevance_weight": 0.25,
+    "social_weight": 0.15
+  },
+  "cognitive_goals": {
+    "max_steps_per_goal": 2,
+    "interaction_steps": 2,
+    "max_goal_history": 100,
+    "step_budgets": {}
+  },
+  "cognitive_initial_states": {},
+  "cognitive_benchmark": {
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71,
+      89
+    ],
+    "modes": [
+      "pipeline",
+      "parallel",
+      "feedback",
+      "hierarchical",
+      "dynamic"
+    ]
+  },
+  "social_actions": {
+    "create_post": false,
+    "reply": false,
+    "like": false,
+    "repost": false,
+    "quote_post": false,
+    "follow": false,
+    "unfollow": false,
+    "no_op": true
+  },
+  "social_topology": {
+    "type": "directed_static",
+    "dynamic": false,
+    "following": {}
+  },
+  "feed": {
+    "ranking": "chronological",
+    "max_items": 50
+  },
+  "simulation": {
+    "ticks": 5,
+    "seed": 42,
+    "activation_order": "shuffled"
+  },
+  "topic": "Library opening hours",
+  "initial_posts": []
+}

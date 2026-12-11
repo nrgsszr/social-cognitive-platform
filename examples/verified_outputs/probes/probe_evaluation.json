@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "pipeline": {
+      "probes": 4,
+      "labeled_probes": 4,
+      "reference_action_agreement": 1.0,
+      "mean_component_calls": 6.0
+    },
+    "parallel": {
+      "probes": 4,
+      "labeled_probes": 4,
+      "reference_action_agreement": 1.0,
+      "mean_component_calls": 6.0
+    },
+    "feedback": {
+      "probes": 4,
+      "labeled_probes": 4,
+      "reference_action_agreement": 1.0,
+      "mean_component_calls": 7.0
+    },
+    "hierarchical": {
+      "probes": 4,
+      "labeled_probes": 4,
+      "reference_action_agreement": 1.0,
+      "mean_component_calls": 6.0
+    }
+  },
+  "label_origins": [
+    "engineering_fixture"
+  ],
+  "interpretation": "Engineering fixtures check plumbing, not empirical human-level decision quality. Use blinded independent human annotations on held-out contexts for research.",
+  "execution_success": "not_measured_offline"
+}

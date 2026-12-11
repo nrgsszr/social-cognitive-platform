@@ -1,0 +1,270 @@
+{
+  "summary": {
+    "pipeline": {
+      "goal_completion_rate_started": {
+        "n": 6,
+        "mean": 0.9482758620689655,
+        "sample_sd": 0.0
+      },
+      "goal_step_alignment_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "execution_validity_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "coordination_error_rate": {
+        "n": 6,
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "component_call_count": {
+        "n": 6,
+        "mean": 480,
+        "sample_sd": 0.0
+      },
+      "mean_latency_ms": {
+        "n": 6,
+        "mean": 0.9013955645817381,
+        "sample_sd": 0.22968515300502979
+      },
+      "architecture_switch_count": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      },
+      "goals_expired": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      }
+    },
+    "parallel": {
+      "goal_completion_rate_started": {
+        "n": 6,
+        "mean": 0.9482758620689655,
+        "sample_sd": 0.0
+      },
+      "goal_step_alignment_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "execution_validity_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "coordination_error_rate": {
+        "n": 6,
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "component_call_count": {
+        "n": 6,
+        "mean": 480,
+        "sample_sd": 0.0
+      },
+      "mean_latency_ms": {
+        "n": 6,
+        "mean": 2.7821121041588035,
+        "sample_sd": 0.1665036795680302
+      },
+      "architecture_switch_count": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      },
+      "goals_expired": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      }
+    },
+    "feedback": {
+      "goal_completion_rate_started": {
+        "n": 6,
+        "mean": 0.9482758620689655,
+        "sample_sd": 0.0
+      },
+      "goal_step_alignment_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "execution_validity_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "coordination_error_rate": {
+        "n": 6,
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "component_call_count": {
+        "n": 6,
+        "mean": 560,
+        "sample_sd": 0.0
+      },
+      "mean_latency_ms": {
+        "n": 6,
+        "mean": 0.8542428125016007,
+        "sample_sd": 0.07369599450121818
+      },
+      "architecture_switch_count": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      },
+      "goals_expired": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      }
+    },
+    "hierarchical": {
+      "goal_completion_rate_started": {
+        "n": 6,
+        "mean": 0.9482758620689655,
+        "sample_sd": 0.0
+      },
+      "goal_step_alignment_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "execution_validity_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "coordination_error_rate": {
+        "n": 6,
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "component_call_count": {
+        "n": 6,
+        "mean": 480,
+        "sample_sd": 0.0
+      },
+      "mean_latency_ms": {
+        "n": 6,
+        "mean": 0.7890942958264683,
+        "sample_sd": 0.10259257160046543
+      },
+      "architecture_switch_count": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      },
+      "goals_expired": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      }
+    },
+    "dynamic": {
+      "goal_completion_rate_started": {
+        "n": 6,
+        "mean": 0.9482758620689655,
+        "sample_sd": 0.0
+      },
+      "goal_step_alignment_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "execution_validity_rate": {
+        "n": 6,
+        "mean": 1.0,
+        "sample_sd": 0.0
+      },
+      "coordination_error_rate": {
+        "n": 6,
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "component_call_count": {
+        "n": 6,
+        "mean": 491,
+        "sample_sd": 0.0
+      },
+      "mean_latency_ms": {
+        "n": 6,
+        "mean": 2.521223541666965,
+        "sample_sd": 0.2939272394174024
+      },
+      "architecture_switch_count": {
+        "n": 6,
+        "mean": 10,
+        "sample_sd": 0.0
+      },
+      "goals_expired": {
+        "n": 6,
+        "mean": 0,
+        "sample_sd": 0.0
+      }
+    }
+  },
+  "paired_tests": [
+    {
+      "comparison": "parallel - pipeline",
+      "endpoint": "goal_completion_rate_started",
+      "n_pairs": 6,
+      "non_tied_pairs": 0,
+      "positive": 0,
+      "negative": 0,
+      "p_two_sided": 1.0,
+      "mean_paired_difference": 0.0,
+      "p_holm": 1.0
+    },
+    {
+      "comparison": "feedback - pipeline",
+      "endpoint": "goal_completion_rate_started",
+      "n_pairs": 6,
+      "non_tied_pairs": 0,
+      "positive": 0,
+      "negative": 0,
+      "p_two_sided": 1.0,
+      "mean_paired_difference": 0.0,
+      "p_holm": 1.0
+    },
+    {
+      "comparison": "hierarchical - pipeline",
+      "endpoint": "goal_completion_rate_started",
+      "n_pairs": 6,
+      "non_tied_pairs": 0,
+      "positive": 0,
+      "negative": 0,
+      "p_two_sided": 1.0,
+      "mean_paired_difference": 0.0,
+      "p_holm": 1.0
+    },
+    {
+      "comparison": "dynamic - pipeline",
+      "endpoint": "goal_completion_rate_started",
+      "n_pairs": 6,
+      "non_tied_pairs": 0,
+      "positive": 0,
+      "negative": 0,
+      "p_two_sided": 1.0,
+      "mean_paired_difference": 0.0,
+      "p_holm": 1.0
+    }
+  ],
+  "controls": "Same seed, topic, population, initial state, actions, components and budgets per pair.",
+  "limitations": [
+    "Rule-based reference components, no real LLM calls; these are engineering benchmark outputs.",
+    "Seeds vary execution order, not subjects or semantic task diversity.",
+    "Different architectures generate different social trajectories and possibly different goals.",
+    "Goal completion is operational; it is not independent semantic decision quality.",
+    "Pipeline and Parallel have the same weighted scoring function; equal behavior is expected.",
+    "Sign tests have limited power with few non-tied pairs; absence of significance is not equivalence.",
+    "Latency includes thread scheduling and runtime noise; it is descriptive only."
+  ]
+}

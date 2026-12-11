@@ -1,0 +1,15 @@
+{
+  "dataset_id": "drift_calibration_v1",
+  "ground_truth_phases": [
+    "no_drift",
+    "known_synthetic_drift",
+    "confounded_drift"
+  ],
+  "n_trajectories": 3,
+  "schema_version": "1.0.0",
+  "trajectory_ids": [
+    "no_drift_001",
+    "known_synthetic_drift_001",
+    "confounded_drift_001"
+  ]
+}
